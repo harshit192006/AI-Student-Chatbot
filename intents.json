@@ -1,0 +1,116 @@
+{
+  "intents": [
+    {
+      "tag": "admission",
+      "patterns": [
+        "admission",
+        "admission process",
+        "how to get admission",
+        "apply for admission"
+      ],
+      "responses": [
+        "You can apply for admission through the college admission portal or by visiting the admission office."
+      ]
+    },
+    {
+      "tag": "fees",
+      "patterns": [
+        "fees",
+        "fee structure",
+        "tuition fee",
+        "college fees"
+      ],
+      "responses": [
+        "Please contact the accounts office or visit the college website for the latest fee structure."
+      ]
+    },
+    {
+      "tag": "library",
+      "patterns": [
+        "library",
+        "library timing",
+        "library hours"
+      ],
+      "responses": [
+        "The library is open from 9:00 AM to 5:00 PM on all working days."
+      ]
+    },
+    {
+      "tag": "exam",
+      "patterns": [
+        "exam",
+        "exam date",
+        "exam schedule",
+        "when are exams"
+      ],
+      "responses": [
+        "The examination schedule will be announced by the university before the exams."
+      ]
+    },
+    {
+      "tag": "hostel",
+      "patterns": [
+        "hostel",
+        "hostel facility",
+        "hostel fees"
+      ],
+      "responses": [
+        "Separate hostel facilities are available for boys and girls."
+      ]
+    },
+    {
+      "tag": "placement",
+      "patterns": [
+        "placement",
+        "campus placement",
+        "companies visiting"
+      ],
+      "responses": [
+        "Our Training and Placement Cell organizes campus recruitment every year."
+      ]
+    },
+    {
+      "tag": "courses",
+      "patterns": [
+        "courses",
+        "available courses",
+        "branches"
+      ],
+      "responses": [
+        "We offer B.Tech, MBA, MCA, BCA and other undergraduate and postgraduate programs."
+      ]
+    },
+    {
+      "tag": "contact",
+      "patterns": [
+        "contact",
+        "phone number",
+        "email"
+      ],
+      "responses": [
+        "You can contact the college office during working hours or visit the official website."
+      ]
+    },
+    {
+      "tag": "scholarship",
+      "patterns": [
+        "scholarship",
+        "financial aid"
+      ],
+      "responses": [
+        "Scholarships are available for eligible students based on government and college rules."
+      ]
+    },
+    {
+      "tag": "greeting",
+      "patterns": [
+        "hello",
+        "hi",
+        "hey"
+      ],
+      "responses": [
+        "Hello! How can I help you today?"
+      ]
+    }
+  ]
+}
